@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>个人主页 | Personal Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:#f7f7f5;color:#202020;
+  font-family:Arial,"Microsoft YaHei",sans-serif;
+}
+nav{
+  display:flex;justify-content:space-between;
+  align-items:center;padding:28px 8%;
+  border-bottom:1px solid #e5e5e2;
+}
+.logo{font-size:19px;font-weight:bold;letter-spacing:2px}
+nav a{color:#555;text-decoration:none;margin-left:25px;font-size:13px}
+.hero{padding:130px 10% 120px}
+.tag{font-size:12px;letter-spacing:3px;color:#888}
+h1{font-size:clamp(48px,9vw,100px);line-height:1.08;
+margin:35px 0;font-weight:500;letter-spacing:-5px}
+h1 span{color:#999}
+.intro{font-size:16px;color:#777;line-height:2}
+.line{width:55px;height:2px;background:#222;margin:35px 0}
+.section{padding:90px 10%;border-top:1px solid #e5e5e2}
+.section h2{font-size:35px;font-weight:500;margin-bottom:35px}
+.section p{color:#777;line-height:2;font-size:15px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.project{
+  background:#ededeb;padding:45px 30px;
+  min-height:180px;display:flex;flex-direction:column;
+  justify-content:space-between;
+}
+.project h3{font-size:21px;font-weight:500}
+.project span{font-size:12px;color:#888;letter-spacing:2px}
+.skills{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+.skills span{padding:12px 20px;border:1px solid #ddd;
+border-radius:30px;font-size:13px;color:#666}
+.contact a{color:#222;text-decoration:none;border-bottom:1px solid #222}
+footer{padding:35px 10%;font-size:12px;color:#999}
+@media(max-width:600px){
+ nav{padding:22px 6%}
+ nav a{margin-left:12px;font-size:11px}
+ .hero{padding:90px 7%}
+ h1{letter-spacing:-3px}
+ .section{padding:65px 7%}
+ .projects{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">PORTFOLIO.</div>
+  <div>
+    <a href="#about">关于</a>
+    <a href="#projects">作品</a>
+    <a href="#contact">联系</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="tag">WELCOME TO MY WORLD</div>
+  <h1>HELLO,<br>I AM <span>YOU.</span></h1>
+  <div class="line"></div>
+  <p class="intro">
+    用设计记录灵感，用创造探索世界。<br>
+    这里是我的个人空间，也是我的作品集。
+  </p>
+</header>
+
+<section class="section" id="about">
+  <h2>About Me.</h2>
+  <p>
+    你好，欢迎来到我的个人网站。<br>
+    我热爱探索新事物，喜欢设计、创意与数字世界。<br>
+    希望通过这个网站，记录想法，展示作品，分享生活。
+  </p>
+</section>
+
+<section class="section" id="projects">
+  <h2>Selected Works.</h2>
+  <div class="projects">
+    <div class="project">
+      <span>PROJECT 01</span>
+      <h3>Creative Design</h3>
+    </div>
+    <div class="project">
+      <span>PROJECT 02</span>
+      <h3>Digital Creation</h3>
+    </div>
+    <div class="project">
+      <span>PROJECT 03</span>
+      <h3>Personal Projects</h3>
+    </div>
+    <div class="project">
+      <span>PROJECT 04</span>
+      <h3>More Coming Soon</h3>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <h2>My Skills.</h2>
+  <p>持续学习，持续创造。</p>
+  <div class="skills">
+    <span>Creative</span>
+    <span>Design</span>
+    <span>Technology</span>
+    <span>AI</span>
+    <span>Web Development</span>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <h2>Let's Connect.</h2>
+  <p>感谢你的访问，期待与你交流。</p>
+  <br>
+  <p>联系方式：<a href="mailto:your@email.com">your@email.com</a></p>
+</section>
+
+<footer>© 2026 MY PORTFOLIO. ALL RIGHTS RESERVED.</footer>
+
+</body>
+</html>
